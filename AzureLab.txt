@@ -1,0 +1,45 @@
+Task-1:
+- Check python version.
+- Create a virtual environment--- A virtual environment keeps this project's Python packages separate from other projects on your laptop.
+- python -c "import sys; print(sys.executable)"--- The second command should show a Python executable inside your project's .venv directory.
+- python -m pip install flask.
+
+- azure-flask-portfolio/
+
+app.py
+
+requirements.txt
+
+templates/
+
+index.html
+
+
+static/
+
+css/
+
+style.css
+
+- app.py: Main Python application.
+- requirements.txt: Lists dependencies needed to run the application.
+- templates/: Contains HTML pages rendered by Flask.
+- static/: Contains CSS, JavaScript and other static assets.
+- style.css: Controls the appearance of our portfolio.
+
+--> app.py file:
+- Flask(__name__) creates the application.
+- @app.route("/") defines the homepage URL.
+- render_template() loads the HTML file from the templates folder.
+- /health provides a simple endpoint to check whether the application is responding.
+- app.run() starts the local development server.
+
+--> requirements.txt file:
+Flask>=3.1,<4.0
+gunicorn>=23.0,<24.0
+- Flask's built-in development server is for local development. Gunicorn is a production WSGI server that we'll use later when deploying to Linux-based Azure App Service.
+
+-----------------------------
+Task-2:
+
+- gitignore--- to exclude unnecessary and sensitive files.
