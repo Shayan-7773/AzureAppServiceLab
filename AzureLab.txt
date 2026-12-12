@@ -43,3 +43,20 @@ gunicorn>=23.0,<24.0
 Task-2:
 
 - gitignore--- to exclude unnecessary and sensitive files.
+
+- git init.
+- git status.
+- 2767435 (HEAD -> main) Initial commit: Add Flask portfolio application.
+
+-- git remote add origin https://github.com/Shayan-7773/AzureAppServiceLab.git
+- git remote: Manages remote repository connections.
+- add: Adds a new remote.
+- origin: The conventional name for your GitHub repository.
+- URL: Your actual GitHub repository address.
+
+-- git push -u origin main
+- push: Uploads your committed changes.
+- origin: Specifies your GitHub repository.
+- main: Specifies the branch to upload.
+- -u: Sets the upstream relationship, making future pushes easier.
+
