@@ -44,3 +44,6 @@ jobs:
         with:
           app-name: ShayanAzureFlaskPortfolio
           package: .
+
+              - name: Run automated tests
+        run: python -m pytest tests/ -v
